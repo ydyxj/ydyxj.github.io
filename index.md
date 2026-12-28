@@ -39,9 +39,6 @@ Thank you for visiting my website.
 
 
 ## Research Interests
-
-### Neural Dynamics of Multisensory Perception and Cognition
-
 My research focuses on the neural mechanisms underlying **multisensory perception and cross-modal interactions**, from basic sensory processing to higher-level functions such as language and reading. Combining psychophysical approaches with M/EEG, I investigate how neural dynamics, cognitive states and distributed brain networks shape multisensory processing.
 
 <style>
