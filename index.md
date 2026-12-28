@@ -72,22 +72,46 @@ My research focuses on the neural mechanisms underlying **multisensory perceptio
 </style>
 
 <div class="research-list" markdown="0">
+
   <section class="research-item" aria-labelledby="theme-language-reading">
-    <h3 id="theme-language-reading"><a href='{{ "/research/language-reading/" | relative_url }}'>Multisensory Mechanisms of Language and Reading</a></h3>
-    <div class="research-keywords" aria-label="Keywords"><span>Letter–speech sound integration</span><span>Audiovisual integration</span><span>Reading</span><span>Alpha phase</span></div>
-    <a class="research-more" href='{{ "/research/language-reading/" | relative_url }}' aria-label="Read more about Multisensory Mechanisms of Language and Reading">
+    <h3 id="theme-language-reading">
+      <a href='{{ "/research/language-reading/" | relative_url }}'>
+        Multisensory Mechanisms of Language and Reading
+      </a>
+    </h3>
+    <div class="research-keywords" aria-label="Keywords">
+      <span>Letter–speech sound integration</span>
+      <span>Audiovisual integration</span>
+      <span>Reading</span>
+      <span>Alpha phase</span>
+    </div>
   </section>
 
   <section class="research-item" aria-labelledby="theme-neural-oscillations">
-    <h3 id="theme-neural-oscillations"><a href='{{ "/research/neural-oscillations/" | relative_url }}'>Cross-modal entrainment in associated with neural phase</a></h3>
-    <div class="research-keywords" aria-label="Keywords"><span>Cross-modal entrainment</span><span>Phase-relay</span><span>Temporal precision</span></div>
-    <a class="research-more" href='{{ "/research/neural-oscillations/" | relative_url }}' aria-label="Read more about Neural Oscillations and Multisensory Perception">
+    <h3 id="theme-neural-oscillations">
+      <a href='{{ "/research/neural-oscillations/" | relative_url }}'>
+        Cross-modal Entrainment and Neural Phase Dynamics
+      </a>
+    </h3>
+    <div class="research-keywords" aria-label="Keywords">
+      <span>Cross-modal entrainment</span>
+      <span>Phase relay</span>
+      <span>Temporal precision</span>
+    </div>
   </section>
 
   <section class="research-item" aria-labelledby="theme-cognitive-control">
-    <h3 id="theme-cognitive-control"><a href='{{ "/research/cognitive-control/" | relative_url }}'>Influence of Cognitive load in Multisensory Processing</a></h3>
-    <div class="research-keywords" aria-label="Keywords"><span>Working memory load</span><span>Prestimulus state</span><span>Multisensory illusions</span><span>Modality-specificity</span></div>
-    <a class="research-more" href='{{ "/research/cognitive-control/" | relative_url }}' aria-label="Read more about Cognitive Control of Multisensory Processing">
+    <h3 id="theme-cognitive-control">
+      <a href='{{ "/research/cognitive-control/" | relative_url }}'>
+        Cognitive Load and Multisensory Processing
+      </a>
+    </h3>
+    <div class="research-keywords" aria-label="Keywords">
+      <span>Working memory load</span>
+      <span>Prestimulus state</span>
+      <span>Multisensory illusions</span>
+      <span>Modality specificity</span>
+    </div>
   </section>
 
 </div>
@@ -119,6 +143,7 @@ My research focuses on the neural mechanisms underlying **multisensory perceptio
   margin-bottom: 0;
 }
 </style>
+
 
 ## News and Updates
 
